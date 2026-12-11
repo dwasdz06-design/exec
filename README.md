@@ -19,7 +19,6 @@ A high-performance, lightweight execution environment featuring the classic Syna
 ```text
 Synapse/
 ├── SynapseUI.exe          # Main application launcher
-├── OctaneBypass.dll       # Core bridge module
 ├── SynapseUI.exe.config   # .NET runtime configuration
 ├── bin/                   # Runtime dependencies (CefSharp, Chromium, libraries)
 │   ├── custom/            # Monaco editor web assets & syntax definitions
